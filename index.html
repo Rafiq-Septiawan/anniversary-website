@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Anniversary Sayang ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="starterClick" style="
+        position: fixed;
+        inset: 0;
+        z-index: 99999;
+        cursor: pointer;
+    "></div>
+
+    <div class="popup-overlay" id="musicPopup">
+    <div class="popup-box">
+        <button class="close-btn" onclick="closePopup()">✕</button>
+
+        <h2 class="popup-title">Sayang, web ini ada backsound-nya loh. Nih cara nyalainnya…</h2>
+        <p class="popup-text">
+        Kamu klik aja tombol yang warna pink dibawah ini sayang ❤️  
+        <br>Terus kalau mau atur volume, liat di bagian <b>pojok kanan atas</b>.  
+        Kamu bisa atur kecil atau besar volume nya sesuka kamu 😘✨
+        </p>
+
+        <button class="popup-btn" onclick="closePopup()">Oteyy sayang, aku paham 😊</button>
+    </div>
+    </div>
+
+    <!-- Loading Screen -->
+    <div class="loading" id="loading">
+        <div class="loading-heart">❤️</div>
+        <p>Haloo sayangg, sebentar yaa loading dulu hehe...</p>
+    </div>
+
+    <!-- Music Control -->
+    <div class="music-control">
+        <div class="music-box">
+            <button id="muteBtn" class="music-btn">🔊</button>
+            <div class="volume-container">
+                <span class="volume-icon">🎵</span>
+                <input type="range" id="volumeSlider" class="volume-slider" min="0" max="100" value="50">
+                <span class="volume-percentage" id="volumePercentage">50%</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 1: Opening -->
+    <section id="opening" class="section active">
+        <div class="container">
+            <h1 class="big-title">Happy 1st Anniversary</h1>
+            <p class="subtitle">Untuk uwi, yang cantik dan selalu akuu sayangg</p>
+            <p class="intro-text">
+                <br>Walau jarak misahin kita, tapi kamu tetep jadi tempat pulang favoritku.
+                <br>Ada hari-hari kita cuma bisa saling kuatkan lewat suara dan layar kecil.
+                <br>Chat, telepon, video call semuanya cukup buat bikin aku senyum tiap hari.  
+                <br>tapi semua itu cukup buat bikin aku yakin sama kamu.
+                <br>Hari ini aku mau kasih sesuatu kecil, tapi penuh cinta, khusus buat kamu.
+            </p>
+            <button class="btn-primary" onclick="goToSection('quiz')">Mulai Yuk, Cintaku ❤️</button>
+        </div>
+    </section>
+
+    <!-- Section 2: Quiz -->
+    <section id="quiz" class="section">
+        <div class="container">
+            <h2>Seberapa Kenal Kamu Sama Aku?</h2>
+            <div class="quiz-container">
+                <div class="quiz-question" id="quizQuestion"></div>
+                <div class="quiz-options" id="quizOptions"></div>
+                <div class="quiz-result" id="quizResult"></div>
+                <button class="btn-primary" id="nextQuizBtn" style="display:none;">Lanjut ➜</button>
+            </div>
+            <button class="btn-secondary" onclick="goToSection('gallery')">Skip Quiz ➜</button>
+        </div>
+    </section>
+
+    <!-- Section 3: Photo Gallery -->
+    <section id="gallery" class="section">
+        <div class="container">
+            <h2>Galeri Cantikku</h2>
+            <p class="section-subtitle">Foto-foto yang selalu bikin aku semangat & tersenyum</p>
+            <div class="gallery-slider">
+                <button class="slider-btn prev" onclick="changePhoto(-1)">❮</button>
+                <div class="photo-frame">
+                    <img id="currentPhoto" src="images/photo1.jpg" alt="Photo">
+                    <p class="photo-caption" id="photoCaption">Loading...</p>
+                </div>
+                <button class="slider-btn next" onclick="changePhoto(1)">❯</button>
+            </div>
+            <div class="photo-dots" id="photoDots"></div>
+            <button class="btn-primary" onclick="goToSection('timeline')">Lanjut ➜</button>
+        </div>
+    </section>
+
+    <!-- Section 4: Timeline -->
+    <section id="timeline" class="section">
+        <div class="container">
+            <h2>Perjalanan Kita Bersama 💕</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">08 November 2024</div>
+                    <div class="timeline-content">
+                        <h3>Pertama Kali Kenal</h3>
+                        <p>Malam itu harusnya cuma malam biasa… tapi ternyata jadi salah satu malam yang paling berarti dalam hidup aku.
+                           Sekitar jam setengah 11 lewat, aku iseng buka anon di telegram, di bot anon warna coklat itu. Niatnya cuma cari obrolan random buat ngisi waktu sebelum tidur. Tapi aku ga nyangka, dari obrolan sederhana itu… aku dipertemukan sama seseorang yang akhirnya jadi rumah buat hati aku yaitu kamu.
+                           Awalnya kita ngobrol hal-hal ringan, tapi kok rasanya nyambung banget. Kamu seru, hangat, dan setiap balasan dari kamu tuh bikin aku makin nyaman. Dari chat yang cuma iseng, berubah jadi ngobrol random panjang tanpa sadar waktu jalan.
+                           Ga lama kemudian, kita pindah ke chat pribadi. Mulai dari Telegram dulu, trus baru lanjut ke WhatsApp. Dan dari situ, aku mulai benar-benar deket sama kamu. Aku PDKT pelan-pelan, tapi tulus… karena dari awal aku udah ngerasa kamu itu berbeda.
+                           Siapa sangka, obrolan random di malam yang seharusnya biasa itu…
+                           jadi awal dari cerita indah kita sampai sekarang.❤️✨</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">12 November 2024</div>
+                    <div class="timeline-content">
+                        <h3>Move ke WhatsApp pertama kali</h3>
+                        <p>Setelah beberapa hari chat di telegram, akhirnya 12 November 2024 kita pindah ke WhatsApp. Kamu sendiri yang ngasih nomor kamu ke aku, dan jujur… momen sesimpel itu aja udah bikin aku seneng banget.
+                           Waktu itu kamu masih pake nomor lama, masih malu banget kamu sama akuu wkwkwk. Mau call aja malu, apalagi video call. Bahkan voice note pun kamu ragu-ragu. Tapi justru itu yang bikin kamu keliatan gemesin banget.
+                           Kita masih manggil “lu–gue”, tapi obrolan kita selalu hangat. Malem-malem aku sering gombalin kamu, dan kita sering begadang cuma gara-gara chatan, kadang sampe jam 1 atau jam setengah 2. Aku posisi nya masih semester 5 awal ya pas itu... tapi rasanya semua berjalan natural dan seru banget.
+                           Yang paling bikin greget itu HP kamu. WhatsApp kamu sering error sampai chat kita ilang sendiri. Bisa sebulan sekali ke-reset semuanya—grup, chat pribadi, termasuk chat kita. Kamu kesel, aku juga ikut kesel, tapi ya… itu bagian perjalanan kita juga.
+                           Kamu sampe ganti nomor tiga kali sebelum akhirnya pake yang sekarang. Semoga sekarang udah aman dan ga sering ke-reset lagi.
+                           Dari semua momen itu, ada satu hal yang pelan-pelan aku sadarin…
+                           Aku makin sayang sama kamu, tanpa aku sadar kapan mulainya.❤️</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">08 Desember 2024</div>
+                    <div class="timeline-content">
+                        <h3>Jadian❤️</h3>
+                        <p>Kurang lebih sebulan ngobrol tiap hari di WhatsApp, akhirnya malam itu aku kumpulin keberanian buat bilang perasaan aku ke kamu. Hari itu aku baru pulang dari nikahan abang sepupu aku dari tanggal 7 aku nginep di rumah keluarganya, terus malam tanggal 8 baru pulang dan langsung chat kamu kaya biasa.
+                           Sekitar jam 11, kita quality time lewat chat. Waktu itu kita belum sering sleepcall kayak sekarang, jadi ngobrolnya masih lewat chat aja hehe. Dan lucunya… kamu udah ngantuk berat, mata udah mau pules, kaya orang setengah sadar mau tidur.
+                           Pas momen itu aku akhirnya jujur sama kamu.
+                           Aku sebenernya ngerasa cupu banget nembak lewat chat, ga ada momen spesial, dan kamu lagi setengah tidur pula. Tapi aku cuma pengen kamu tau apa yang aku rasain, malam itu juga.
+                           Dan tanpa aku sangka… kamu nerima aku. Bahkan kamu bilang:
+                           <br>“jadi istri juga mau.”
+                           Astaga, aku langsung ga bisa berhenti senyum. Muka mungkin keliatan biasa aja, tapi dalem hati rasanya heboh banget.
+                           Mulai tanggal 8 Desember 2024, bertepatan dengan hari nikahan abang sepupu aku, kita resmi jadi satu. Hari yang sederhana, tapi jadi salah satu hari paling berarti buat aku.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">12 Desember 2024 & 26 September 2025</div>
+                    <div class="timeline-content">
+                        <h3>Momen Spesial Hari Ulang Tahun Kita</h3>
+                        <p>Tahun kemarin jadi pertama kalinya kita ngerayain ulang tahun sebagai pasangan meski semuanya masih lewat layar.
+                           Ulang tahun kamu duluan, 12 Desember. Waktu itu aku cuma bisa kasih ucapan lewat website kecil yang aku bikin buat kamu. Sederhana, tapi beneran dari hati, karena aku pengen hari spesial kamu tetap kerasa berarti meski kita jauh.
+                           Dan jujur… aku sempet ngerasa bersalah karena belum bisa kasih kado beneran yang bisa kamu pegang dan simpen. Tapi aku berharap ucapan itu cukup bikin kamu senyum.
+                           Terus masuk ke ulang tahun aku, 26 September. Tepat jam 12, kamu ngucapin panjang banget sampai aku senyum sendiri bacanya. Besoknya kamu kirim foto kita, aku lagi tiup lilin, dan kamu ada di samping aku. Memang itu foto AI, tapi tetep bikin aku hangat. Karena niat kamu besar banget: pengen “hadir” di momen itu, meski kita masih jauh.
+                           Dari dua ulang tahun itu, aku ngerti satu hal
+                           walaupun LDR, kita tetap bisa bikin momen sederhana jadi sesuatu yang spesial… karena kita sama-sama usaha dan sama-sama sayang.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">08 Desember 2025</div>
+                    <div class="timeline-content">
+                        <h3>Anniversary Pertama Kita 🤍</h3>
+                           <p>Hari ini kita genap satu tahun bareng. Kadang aku suka mikir, gimana caranya dua orang yang awalnya cuma ketemu dari chat random bisa sampai sejauh ini. Tapi nyatanya… kita beneran sampai ke hari ini.
+                           Setahun bukan waktu yang lama, tapi juga bukan waktu yang sebentar. Ada banyak hal yang kita lewatin....seneng, marah, kangen, ribut kecil, baikan lagi, dan semua momen yang bikin hubungan ini makin kerasa nyata walaupun jarak kita jauh.
+                           Yang paling aku syukurin dari setahun ini adalah kamu. Kamu yang selalu ada, selalu sabar nerima sifat aku yang kadang nyebelin, dan kamu yang terus bikin aku ngerasa punya tempat pulang meski cuma lewat layar.
+                           Aku tau LDR tuh ga gampang, tapi kamu bikin semuanya worth it.
+                           Dan aku berharap… nanti kita bisa rayain anniversary berikutnya bukan cuma lewat chat atau video call, tapi beneran sambil duduk sebelahan.
+                           Happy anniversary yang pertama, sayang.
+                           Makasih udah bertahan, makasih udah milih aku, dan makasih udah bikin satu tahun ini jadi sesuatu yang berarti banget buat aku. ❤️</p>
+                    </div>
+                </div>
+            </div>
+            <button class="btn-primary" onclick="goToSection('game')">Main Game Yuk! ➜</button>
+        </div>
+    </section>
+
+    <!-- Section 5: Mini Game -->
+    <section id="game" class="section">
+        <div class="container">
+            <h2>Tangkap Lovenya Sayang 💖</h2>
+            <p class="section-subtitle">Klik hati sebanyak-banyaknya dalam 30 detik!</p>
+            <div class="game-container">
+                <div class="game-stats">
+                    <div class="stat">Score: <span id="score">0</span></div>
+                    <div class="stat">Time: <span id="timer">30</span>s</div>
+                </div>
+                <div class="game-area" id="gameArea">
+                    <button class="btn-game" id="startGameBtn" onclick="startGame()">Start Game</button>
+                </div>
+                <div class="game-result" id="gameResult"></div>
+            </div>
+            <button class="btn-primary" onclick="goToSection('messages')">Lanjut ➜</button>
+        </div>
+    </section>
+
+    <!-- Popup untuk Random Messages -->
+    <div class="popup-overlay" id="messageInfoPopup" style="display: none;">
+        <div class="popup-box">
+            <button class="close-btn" onclick="closeMessagePopup()">✕</button>
+            
+            <h2 class="popup-title">Haii sayangg, baca ini dulu yaa 💕</h2>
+            <p class="popup-text">
+                Nanti kamu klik tombol <b>"Buka Pesan"</b> berkali-kali ya sayang, 
+                <br>soalnya ada <b>kurang lebih 15 pesan random</b> dari aku buat kamu ❤️
+                <br><br>
+                Setelah selesai baca-baca pesan nya, jangan lupa klik tombol 
+                <b>"Baca Surat Terakhir ➜"</b> di bawahnya yaa biar ga ketinggalan 😊✨
+            </p>
+            
+            <button class="popup-btn" onclick="closeMessagePopup()">Siapp sayangg! 🥰</button>
+        </div>
+    </div>
+
+    <!-- Section 6: Random Messages -->
+    <section id="messages" class="section">
+        <div class="container">
+            <h2>Pesan Spesial Buat Kamu</h2>
+            <p class="section-subtitle">Klik tombol untuk baca pesan random dariku</p>
+            <div class="message-box" id="messageBox">
+                <p class="message-text" id="messageText">Klik tombol di bawah untuk baca pesan!</p>
+            </div>
+            <button class="btn-message" onclick="showRandomMessage()">Buka Pesan</button>
+            <button class="btn-primary" onclick="goToSection('letter')">Baca Surat Terakhir ➜</button>
+        </div>
+    </section>
+
+    <!-- Section 7: Love Letter -->
+    <section id="letter" class="section">
+        <div class="container">
+            <div class="love-letter">
+                <h2>Untuk Kamu, Sayangku...</h2>
+                <p>
+                    Setahun sudah kita bersama, meskipun jarak memisahkan kita. 
+                    Setiap hari aku bersyukur punya kamu dalam hidupku. 
+                    Kamu adalah alasan aku tersenyum setiap pagi, 
+                    kamu adalah semangat aku untuk terus maju.
+                </p>
+                <p>
+                    Aku tahu LDR itu ga gampang. Ada hari-hari dimana kita pengen 
+                    ketemu, peluk, dan ngobrol langsung. 
+                    Tapi kamu selalu jadi alasan aku tetap kuat dan tetap jalanin ini.
+                </p>
+                <p>
+                    Makasih ya, sayang… buat semua sabar yang kamu keluarin buat aku. 
+                    Makasih karena kamu masih bertahan meski aku sering bikin kamu ngambek, 
+                    bikin kamu nangis, marah, badmood, atau kesel sama sikapku. 
+                    Akuu ga sempurna. Tapi kamu tetap nerima aku apa adanya.
+                </p>
+                <p>
+                    Makasih karena kamu tetap ada… dari chat kecil sampai video call yang 
+                    kadang cuma diem tapi tetap bikin hati adem. 
+                    Kita ga perlu janji besar, cukup terus saling jaga dengan cara kita.
+                </p>
+                <p>
+                    I love you so much, sayang. Happy anniversary ❤️🤍
+                </p>
+                <p class="signature">- Dari aku, Rafiq</p>
+            </div>
+            <div class="final-message">
+                <h3>🎉 Thank you for being mine 🎉</h3>
+                <p>Semoga kita terus jalan bareng, pelan tapi pasti.</p>
+            </div>
+            <div class="extra-buttons" style="margin-top: 20px; text-align: center;">
+                <button onclick="goToStart()" class="btn-primary">Kembali ke Awal</button>
+                <button onclick="closeWeb()" class="btn-secondary">Tutup Web</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
